@@ -16,6 +16,10 @@ This skill performs **first-pass bibliographic reference screening** by:
 - 🛠️ Providing corrected references when the real source can be identified
 - 📊 Generating a structured screening report table
 
+## 🔄 Workflow
+
+![Reference Screening Workflow](assets/workflow-diagram.png)
+
 ## 🚀 Use Cases
 
 - **Pre-submission checks** — screen your paper's references before submitting to a journal
